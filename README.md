@@ -15,7 +15,7 @@ The ZIP contains the runnable application, full instructions, a separate exercis
 | Episode | Lab | Status |
 |---|---|---|
 | 1 | [Linux: Users, Permissions, and Processes](01-linux/README.md) | Full practical lab verified; video and Short available |
-| Bonus | [Linux Networking: Fix Connection Refused](linux-networking/README.md) | Materials verified; new lab video and 10-second Short in private review |
+| Bonus | [Linux Networking: Fix Connection Refused](linux-networking/README.md) | English and Hungarian labs and Shorts publicly available |
 | 2 | [Docker: First Containerized Web App](02-docker/README.md) | Planned |
 | 3 | [Podman: Rootless Containers](03-podman/README.md) | Planned |
 | 4 | [CI/CD with GitHub Actions](04-github-actions/README.md) | Planned |
@@ -29,3 +29,12 @@ Original lab code and prose: MIT license, see LICENSE. No credentials, personal 
 ## Linux networking materials
 
 [Download networking ZIP](https://github.com/DhulfiqarZoltan/cloud-devops-labs/raw/refs/heads/main/linux-networking-lab.zip) · [Step-by-step networking guide](linux-networking/README.md) · [Exercise solution](linux-networking/SOLUTION.md). Extract into your Linux home directory as `~/linux-networking-lab`.
+
+
+## Linux processes: Find and Stop the Right Process
+
+Author: Dr. Alwahab Dhulfiqar Zoltan
+
+[Download process lab ZIP](https://github.com/DhulfiqarZoltan/cloud-devops-labs/raw/refs/heads/main/linux-processes-lab.zip) · [Complete process guide](linux-processes/README.md) · [Exercise solution](linux-processes/SOLUTION.md). Extract as `~/linux-processes-lab` inside Linux.
+
+New English and Hungarian tutorial packages cover `Address already in use`, matching a PID to its listening port, owner/command verification, targeted TERM, restart and cleanup. The clean Ubuntu demo and separate port-8080 exercise pass. New videos are prepared for private review.
