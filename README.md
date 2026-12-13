@@ -37,4 +37,13 @@ Author: Dr. Alwahab Dhulfiqar Zoltan
 
 [Download process lab ZIP](https://github.com/DhulfiqarZoltan/cloud-devops-labs/raw/refs/heads/main/linux-processes-lab.zip) · [Complete process guide](linux-processes/README.md) · [Exercise solution](linux-processes/SOLUTION.md). Extract as `~/linux-processes-lab` inside Linux.
 
-New English and Hungarian tutorial packages cover `Address already in use`, matching a PID to its listening port, owner/command verification, targeted TERM, restart and cleanup. The clean Ubuntu demo and separate port-8080 exercise pass. New videos are prepared for private review.
+New English and Hungarian tutorial packages cover `Address already in use`, matching a PID to its listening port, owner/command verification, targeted TERM, restart and cleanup. The clean Ubuntu demo and separate port-8080 exercise pass. English and Hungarian videos are publicly available.
+
+
+## Linux disk space: df and du
+
+Author: Dr. Alwahab Dhulfiqar Zoltan
+
+[Download disk-space ZIP](https://github.com/DhulfiqarZoltan/cloud-devops-labs/raw/refs/heads/main/linux-disk-space-lab.zip) · [Step-by-step guide](linux-disk-space/README.md) · [Exercise solution](linux-disk-space/SOLUTION.md).
+
+A verified Ubuntu lab covering filesystem capacity, folder usage, hidden data, an intentional wrong-path error, inode checks and guarded cleanup. Extract as `~/linux-disk-space-lab`. Only 36 MiB of disposable data is created (48 MiB for the exercise); no filesystem is filled. English and Hungarian tutorial editions share these materials.
