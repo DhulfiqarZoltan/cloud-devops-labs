@@ -47,3 +47,10 @@ Author: Dr. Alwahab Dhulfiqar Zoltan
 [Download disk-space ZIP](https://github.com/DhulfiqarZoltan/cloud-devops-labs/raw/refs/heads/main/linux-disk-space-lab.zip) · [Step-by-step guide](linux-disk-space/README.md) · [Exercise solution](linux-disk-space/SOLUTION.md).
 
 A verified Ubuntu lab covering filesystem capacity, folder usage, hidden data, an intentional wrong-path error, inode checks and guarded cleanup. Extract as `~/linux-disk-space-lab`. Only 36 MiB of disposable data is created (48 MiB for the exercise); no filesystem is filled. English and Hungarian tutorial editions share these materials.
+
+
+## Linux application logs: diagnose a failing feature
+
+Author: Dr. Alwahab Dhulfiqar Zoltan
+
+[Download lab ZIP](linux-app-logs-lab.zip) · [English guide](linux-app-logs/README.md) · [Magyar útmutató](linux-app-logs/README.hu.md) · [Exercise solution](linux-app-logs/SOLUTION.md). A local Python web app, real HTTP 500, grep and tail diagnosis, targeted configuration fix and independent exercise. Video editions are in production.
